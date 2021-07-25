@@ -1,8 +1,8 @@
 What is the game? - Flappy Bird
 
-How do you win/lose? - 
+How do you win/lose? - There is no way to win. You have to get as far as you can without coming in contact with the pipes. You lose when you hit a pipe.
 
-What keys are used to play? - 
+What keys are used to play? - Spacebar
 
 What vars , constants and functions are needed? - 
 
