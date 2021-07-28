@@ -11,5 +11,6 @@ What vars , constants and functions are needed? -
 - Gravity function
 - If you hit the pipes restart the game from zero variable. 
 - Mainloop // runs 60 time per second basic runs game.
+- Obstacles // make pipe variables
 
 eg var playerXpos = num 
