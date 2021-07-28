@@ -7,5 +7,9 @@ What keys are used to play? - Spacebar(Jump)
 What vars , constants and functions are needed? - 
 
 - Add details to the functions
+- PlayerMove Jump function
+- Gravity function
+- If you hit the pipes restart the game from zero variable. 
+- Mainloop // runs 60 time per second basic runs game.
 
 eg var playerXpos = num 
