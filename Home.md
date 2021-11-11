@@ -2,15 +2,98 @@ What is the game? - Flappy Bird
 
 How do you win/lose? - You have to get as far as you can without coming in contact with the pipes. You lose when you hit a pipe. You can't win, you have to beat a previous highscore you gained.
 
-What keys are used to play? - Spacebar(Jump)
+Variables  
 
-What vars , constants and functions are needed? - 
+playerXpos, playerYpos, playerSize(Const) 
 
-- Add details to the functions
-- PlayerMove Jump function
-- Gravity function
-- If you hit the pipes restart the game from zero variable. 
-- Mainloop // runs 60 time per second basic runs game.
-- Obstacles // make pipe variables
+playerXspeed, playerYspeed 
 
-eg var playerXpos = num 
+ 
+
+gameRun = true // this is for running game and game over 
+
+ 
+
+Array  
+
+Enemies (hold multiple objects for enemy info) 
+
+ 
+
+Object  
+
+enemy 
+
+Enemy variables 
+
+ 
+
+enemyXpos,enemyYpos, 
+
+enemySize,enemyXspeed 
+
+,enemyYspeed 
+
+ 
+
+Events 
+
+Keydown // runs keyPressed function  
+
+Keyup // runs keyPressed function 
+
+ 
+
+Functions  
+
+Mainloop // runs 60times per second basic runs game 
+
+//if gameRun == true then run all functions inside it 
+
+ 
+
+// if gameRun is false then display endgame score and username 
+
+ 
+
+playerMove 
+
+// if keypressed == true (eg spacebar) 
+
+Then change playerXpos by playerXspeed 
+
+// same applies for vertrical movement by playerYpos and player Yspeed changes needed 
+
+ 
+
+makeEnemy 
+
+// get all enemy variables 
+
+// create enemy object that holds variables 
+
+// push enemy object into enemies array 
+
+  
+
+drawEnemies 
+
+//forEach loop through enemies array and draw using colorRect function 
+
+ 
+
+enemieMove  
+
+//forEach loop through enemies array moving changing x and y pos 
+
+// if enemy is out of bottom edge of canvas then move back to top and move down the screen again  
+
+// if touching player then set gamerun to false 
+
+ 
+
+ 
+
+colorRect 
+
+// draws rectangle gets x,y,w,h, color  
