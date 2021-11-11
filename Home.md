@@ -97,3 +97,11 @@ enemieMove
 colorRect 
 
 // draws rectangle gets x,y,w,h, color  
+
+
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity. This is to ensure the users can all consistently get the most out of the experience when using a game or program. I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+
+
+
+
+ 
